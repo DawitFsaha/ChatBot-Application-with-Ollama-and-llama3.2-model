@@ -120,12 +120,12 @@ spring.ai.openai.api-key=none
 └── README.md                                     # This file
 ```
 
+## Author
+
+Dawit F Welegebriel
+
 ## API Endpoints
 
 | Method | Endpoint | Parameter | Description |
 |--------|----------|-----------|-------------|
 | GET | /chat | prompt | Send a message to the chatbot |
-
-## Author
-
-Dawit - MSC in Computer Science, Enterprise Architecture Course
